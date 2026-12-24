@@ -50,5 +50,5 @@ def merge_sort(arr):   #create function.\
 
 merge_sort(arr)
 
-print("Sorted Array:", arr)
+print("Sorted Array:", arr) 
  
