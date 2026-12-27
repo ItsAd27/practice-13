@@ -1,7 +1,7 @@
 # Write a program to accept array elements from user and write a quick sort function to sort the array elements
 
 
-# 
+ 
 # Quick Sort Function
 
 # def quick_sort(arr):
@@ -39,8 +39,11 @@
 # sorted_arr = quick_sort(arr)
 
 # print("Sorted Array:", sorted_arr)
+#bubble sort    
 
 
+
+           
 
 def quick_sort(arr):        #create fum
 
