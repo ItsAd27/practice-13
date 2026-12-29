@@ -78,3 +78,4 @@ result = quick_sort(arr)
 
 print("Sorted Array:", result)
 
+quck merge bubble linar binary .... ..searching sort..
