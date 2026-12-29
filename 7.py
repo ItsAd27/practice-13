@@ -22,11 +22,41 @@
 
 #  Write a Python program to search for 30 using Linear Search.
 
-arr = [10, 20, 30, 40, 50]
-key = 30
-for i in range(len(arr)):
-    if arr[i] == key:
-        print("element found at index:", i)
+# arr = [10, 20, 30, 40, 50]
+# key = 30
+# for i in range(len(arr)):
+#     if arr[i] == key:
+#         print("element found at index:", i)
+#         break
+# else:
+#     print("element not found")
+
+
+# arr = [5, 10, 15, 20, 25]
+# key = int(input ("Enter the number :"))
+# for i in range(len(arr)):
+#     if arr[i] == key:
+#         print("element found at index:", i)
+#         break
+# else:
+#     print("element not found") 
+
+# arr = [80, 20, 45, 10, 60, 30]
+# num = int(input("Enter the num:"))
+# for i in range(len(arr)):
+#     if arr[i] == num:
+#         print("element found at index:", i)
+#         break 
+# else:
+#     print("element not found")
+
+# Write a Python program to search for "Anuj" in the given list.
+students = ["Rahul", "Amit", "Sneha", "Samyak", "Priya"]
+num = (input("enter the name of student:"))
+for i in range(len(students)):
+    if students[i] == num:
+        print("student found at index:", i)
         break
 else:
-    print("element not found")
+    
+    print("student not found")
