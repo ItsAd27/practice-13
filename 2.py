@@ -45,37 +45,37 @@
 
            
 
-def quick_sort(arr):        #create fum
+# def quick_sort(arr):        #create fum
 
-    if len(arr) <= 1:         #condi stat
-        return arr
+#     if len(arr) <= 1:         #condi stat
+#         return arr
 
-    pivot = arr[-1]          #- last num
+#     pivot = arr[-1]          #- last num
 
-    left = []             #store smal = 
-    right = []                #store gratr pivot
+#     left = []             #store smal = 
+#     right = []                #store gratr pivot
 
-    for i in arr[:-1]:            #sel all num except lat num
-        if i <= pivot:
-            left.append(i)
-        else:
-            right.append(i)          #comp num with pivot
+#     for i in arr[:-1]:            #sel all num except lat num
+#         if i <= pivot:
+#             left.append(i)
+#         else:
+#             right.append(i)          #comp num with pivot
 
-    return quick_sort(left) + [pivot] + quick_sort(right)
+#     return quick_sort(left) + [pivot] + quick_sort(right)
 
 
-n = int(input("Enter number of elements: "))
+# n = int(input("Enter number of elements: "))
 
-arr = []
+# arr = []
 
-for i in range(n):
-    num = int(input("Enter element: "))
-    arr.append(num)
+# for i in range(n):
+#     num = int(input("Enter element: "))
+#     arr.append(num)
 
-print("Original Array:", arr)
+# print("Original Array:", arr)
 
-result = quick_sort(arr)
+# result = quick_sort(arr)
 
-print("Sorted Array:", result)
+# print("Sorted Array:", result)
 
-quck merge bubble linar binary .... ..searching sort..
+# #  quck merge bubble linar binary .... ..searching sort..

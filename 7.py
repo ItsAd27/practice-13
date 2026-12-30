@@ -1,18 +1,12 @@
-# arr= [5,3,8,1,2]
-# n= len(arr)
-# for i in range(n):
-#     for j in range(n+i+1):
-#         if arr[i] < arr[j+1]:
-#             arr[i], arr[j+1] = arr[j+1], arr[i]
-# print("sorted number:" ,arr)
+arr= [5,3,8,1,2]
+n= len(arr)
+for i in range(n):
+    for j in range(n+i+1):
+        if arr[i] < arr[j+1]:
+            arr[i], arr[j+1] = arr[j+1], arr[i]
+print("sorted number:" ,arr)
 
-# arr= [12,32,22,99,74,51]
-# # num =int(input("Enter the number"))
-# n = len(arr)
-# for i in range(n):
-#     for j in range(n-i-1):
-#         if arr[j] > arr[j+1]:
-#             arr[j] ,arr[j+1] = arr[j+1] ,arr[j]
+#
             
 
 # print("sorted num",arr)
@@ -51,12 +45,38 @@
 #     print("element not found")
 
 # Write a Python program to search for "Anuj" in the given list.
-students = ["Rahul", "Amit", "Sneha", "Samyak", "Priya"]
-num = (input("enter the name of student:"))
-for i in range(len(students)):
-    if students[i] == num:
-        print("student found at index:", i)
-        break
-else:
-    
-    print("student not found")
+# students = ["Rahul", "Amit", "Sneha", "Samyak", "Priya"]
+# num = (input("enter the name of student:"))
+# for i in range(len(students)):
+#     if students[i] == num:
+#         print("student found at index:", i)
+#         break
+# else:
+
+    # print("student not found")
+
+# def Bubble_Sort(arr):
+#     n = len(arr)
+#     for i in range(n):
+#         for j in range(0, n-i-1):
+#             if arr[j] > arr[j+1]: 
+#          arr[j], arr[j+1] = arr[j+1], arr[j]
+#       
+#
+
+#  print(" not sorted array:", arr) 
+
+#     # return arr
+
+#linear search
+# arr=[3144,15,91, 92, 65, 35, 89]
+# num = int(input("enter the number"))
+# for i in range (len(arr)):
+#     if len[arr] == num:
+#         print(" soreted elemet in the index: ", i)
+#         break
+#     else:
+#         print("element not found")
+              
+# arr[]
+# num=
